@@ -13,13 +13,13 @@
 <p align="center">
   <a href="https://theme.prohomelab.com/ru/">Документация</a> ·
   <a href="https://theme.prohomelab.com/ru/gallery/">Галерея</a> ·
-  <a href="https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.1.tgz">Скачать тему 0.0.1</a> ·
+  <a href="https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.2.tgz">Скачать тему 0.0.2</a> ·
   <a href="https://github.com/stilicho2011/prohomelab-theme-docs/issues">GitHub Issues</a>
 </p>
 
 Тему **ProHomeLab** я сделал для [своего блога о домашней лаборатории](https://prohomelab.com/). Все статьи я пишу в Obsidian. Мне удобно хранить текст, скриншоты и английский перевод каждой статьи в одной папке. Из этих файлов Astro собирает статический сайт с поиском, лентами RSS и переключателем языков.
 
-**Версию 0.0.1 уже можно потестировать.** В этом репозитории лежат готовый сайт с документацией и архив темы. Чтобы [запустить блог у себя на компьютере](https://theme.prohomelab.com/ru/getting-started/), достаточно скачать архив. Клонировать репозиторий, покупать домен и искать хостинг не нужно.
+**Версию 0.0.2 уже можно потестировать.** В этом репозитории лежат готовый сайт с документацией и архив темы. Чтобы [запустить блог у себя на компьютере](https://theme.prohomelab.com/ru/getting-started/), достаточно скачать архив. Клонировать репозиторий, покупать домен и искать хостинг не нужно.
 
 ## Как выглядит блог
 
@@ -48,14 +48,14 @@
 На момент написания документации в проекте использовался Astro версии 7.4.12. Для этой версии требуется Node.js 22.23.4 или новее. Сборка проверена с использованием Node.js 24.20.0 и npm. Для экспериментов советую выделить отдельную виртуальную машину.
 
 1. Создайте папку для блога, например `my-blog`.
-2. [Скачайте архив темы](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.1.tgz) и сохраните его в этой папке. Распаковывать архив не нужно. Если хотите проверить скачанный файл, сравните его контрольную сумму с [SHA-256 архива](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.1.tgz.sha256).
+2. [Скачайте архив темы](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.2.tgz) и сохраните его в этой папке. Распаковывать архив не нужно. Если хотите проверить скачанный файл, сравните его контрольную сумму с [SHA-256 архива](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.2.tgz.sha256).
 3. Откройте терминал в папке `my-blog` и выполните команды по порядку.
 
 ```sh
 npm init -y
 npm pkg set type=module scripts.dev="astro dev" scripts.build="astro build" scripts.preview="astro preview"
 npm install astro@7.4.12
-npm install ./astro-theme-prohomelab-0.0.1.tgz
+npm install ./astro-theme-prohomelab-0.0.2.tgz
 ```
 
 Теперь откройте руководство **[«Первый технический блог»](https://theme.prohomelab.com/ru/first-blog/)**. В архив входит только сама тема. В руководстве есть примеры четырех файлов для вашего блога. По ним вы подключите тему, настроите коллекции статей и страниц, создадите главную страницу и напишете первую статью.

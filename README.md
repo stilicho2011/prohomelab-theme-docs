@@ -13,13 +13,13 @@
 <p align="center">
   <a href="https://theme.prohomelab.com/">Documentation</a> ·
   <a href="https://theme.prohomelab.com/gallery/">Gallery</a> ·
-  <a href="https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.1.tgz">Download 0.0.1</a> ·
+  <a href="https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.2.tgz">Download 0.0.2</a> ·
   <a href="https://github.com/stilicho2011/prohomelab-theme-docs/issues">GitHub Issues</a>
 </p>
 
 I built **ProHomeLab** for [my homelab blog](https://prohomelab.com/en/). I write in Obsidian, so I wanted to keep each article, its screenshots and its translation in one folder. The theme turns those Markdown files into a static Astro site with search, RSS feeds and a language switcher.
 
-**Version 0.0.1 is ready for testing.** This repository hosts the documentation and the installable theme archive. You can [try it locally](https://theme.prohomelab.com/getting-started/) without cloning the repository or setting up hosting.
+**Version 0.0.2 is ready for testing.** This repository hosts the documentation and the installable theme archive. You can [try it locally](https://theme.prohomelab.com/getting-started/) without cloning the repository or setting up hosting.
 
 ## A look at Lab Notes
 
@@ -48,14 +48,14 @@ On a desktop, the table of contents sits alongside the article. On a phone, read
 The examples use Astro 7.4.12, which requires Node.js 22.23.4 or newer. The build was tested with Node.js 24.20.0 and npm. A spare VM is a good place to try the preview.
 
 1. Create a folder called `my-blog`.
-2. [Download the theme archive](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.1.tgz) into that folder. Keep it intact. You can check the file against the [SHA-256 checksum](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.1.tgz.sha256).
+2. [Download the theme archive](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.2.tgz) into that folder. Keep it intact. You can check the file against the [SHA-256 checksum](https://theme.prohomelab.com/downloads/astro-theme-prohomelab-0.0.2.tgz.sha256).
 3. Open a terminal in `my-blog` and run the following commands.
 
 ```sh
 npm init -y
 npm pkg set type=module scripts.dev="astro dev" scripts.build="astro build" scripts.preview="astro preview"
 npm install astro@7.4.12
-npm install ./astro-theme-prohomelab-0.0.1.tgz
+npm install ./astro-theme-prohomelab-0.0.2.tgz
 ```
 
 Next, follow **[Your first blog](https://theme.prohomelab.com/first-blog/)** to configure Astro, define the content collections and add the homepage and first post. The archive contains the theme itself. The guide provides the four files for your new blog.
