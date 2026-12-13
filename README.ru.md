@@ -1,3 +1,5 @@
+<!-- Этот файл обновляется при сборке документации. Вносите правки в apps/docs/public/README.ru.md в репозитории с исходниками. -->
+
 <p align="center">
   <img src="./favicon.svg" width="72" height="72" alt="">
 </p>
